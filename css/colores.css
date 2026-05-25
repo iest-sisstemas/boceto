@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+/*Aplico colores al fono de la pagina web*/
+body{
+        background: #6EAF7F;
+    }
+
+/*Aplico colores a los bordes de las cajas de la pagina web*/
+header,nav, section, article, div,aside, footer{
+    border: 3px solid black;
+    margin: 5px;
+}
+
+/*Aplico ancho al header "Encabezado"*/
+header{
+    padding: 15px;
+    background: #ccc;
+}
+
+/*Aplico ancho al menu "Encabezado"*/
+nav{
+    padding: 20px;
+    background: #3677E7;
+}
+
+/*Aplico ancho a las secciones "seccion-1"*/
+.seccion1{
+    padding: 20px;
+    height: 120px;
+    background: #C2EA34;
+}
+
+.seccion2{
+    padding: 10px;
+    background: #31DAED;
+    display: flex;
+}
+
+.contenedor1{
+    padding: 20px;
+    background: #2CF2E4;
+    width: 70%;
+}
+
+.contenedor2{
+    padding: 20px;
+    background: #2CF2E4;
+    width: 30%;
+}
+
+article{
+    height: 100px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+aside{
+    width: 30%;
+    padding: 20px;
+    background: #A2BB63;
+}
+
+footer{
+    font-size:40px;
+    padding: 15px;
+    background: #C2EA34;
+}
+
